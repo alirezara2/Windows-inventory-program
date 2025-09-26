@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="AnbarDari_DBModelStoreContainer" CdmEntityContainer="AnbarDari_DBEntities">
+    <EntitySetMapping Name="TUsers">
+      <EntityTypeMapping TypeName="AnbarDari_DBModel.TUser">
+        <MappingFragment StoreEntitySet="TUser">
+          <ScalarProperty Name="User_Cont" ColumnName="User_Cont" />
+          <ScalarProperty Name="User_Password" ColumnName="User_Password" />
+          <ScalarProperty Name="User_UserName" ColumnName="User_UserName" />
+          <ScalarProperty Name="User_ID" ColumnName="User_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TNeroes">
+      <EntityTypeMapping TypeName="AnbarDari_DBModel.TNero">
+        <MappingFragment StoreEntitySet="TNero">
+          <ScalarProperty Name="Nero_DateAstekhdam" ColumnName="Nero_DateAstekhdam" />
+          <ScalarProperty Name="Nero_DateTavalod" ColumnName="Nero_DateTavalod" />
+          <ScalarProperty Name="Nero_Mobile" ColumnName="Nero_Mobile" />
+          <ScalarProperty Name="Nero_FullName" ColumnName="Nero_FullName" />
+          <ScalarProperty Name="Nero_ID" ColumnName="Nero_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="TAnbars">
+      <EntityTypeMapping TypeName="AnbarDari_DBModel.TAnbar">
+        <MappingFragment StoreEntitySet="TAnbar">
+          <ScalarProperty Name="Anbar_Shar" ColumnName="Anbar_Shar" />
+          <ScalarProperty Name="Anbar_Time" ColumnName="Anbar_Time" />
+          <ScalarProperty Name="Anbar_Date" ColumnName="Anbar_Date" />
+          <ScalarProperty Name="Anbar_Cunt" ColumnName="Anbar_Cunt" />
+          <ScalarProperty Name="Anbar_Title" ColumnName="Anbar_Title" />
+          <ScalarProperty Name="Anbar_ID" ColumnName="Anbar_ID" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

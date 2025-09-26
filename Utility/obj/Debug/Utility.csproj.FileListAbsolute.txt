@@ -1,0 +1,6 @@
+D:\Project_CSharp\Accounting\AnbarDari\Utility\bin\Debug\Utility.dll
+D:\Project_CSharp\Accounting\AnbarDari\Utility\bin\Debug\Utility.pdb
+D:\Project_CSharp\Accounting\AnbarDari\Utility\obj\Debug\Utility.csproj.AssemblyReference.cache
+D:\Project_CSharp\Accounting\AnbarDari\Utility\obj\Debug\Utility.csproj.CoreCompileInputs.cache
+D:\Project_CSharp\Accounting\AnbarDari\Utility\obj\Debug\Utility.dll
+D:\Project_CSharp\Accounting\AnbarDari\Utility\obj\Debug\Utility.pdb

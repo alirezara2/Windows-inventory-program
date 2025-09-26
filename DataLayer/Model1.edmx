@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="AnbarDari_DBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="TAnbar">
+          <Key>
+            <PropertyRef Name="Anbar_ID" />
+          </Key>
+          <Property Name="Anbar_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Anbar_Title" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Anbar_Cunt" Type="bigint" Nullable="false" />
+          <Property Name="Anbar_Date" Type="date" Nullable="false" />
+          <Property Name="Anbar_Time" Type="time" Precision="7" Nullable="false" />
+          <Property Name="Anbar_Shar" Type="nvarchar" MaxLength="50" />
+        </EntityType>
+        <EntityType Name="TNero">
+          <Key>
+            <PropertyRef Name="Nero_ID" />
+          </Key>
+          <Property Name="Nero_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="Nero_FullName" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="Nero_Mobile" Type="bigint" Nullable="false" />
+          <Property Name="Nero_DateTavalod" Type="date" Nullable="false" />
+          <Property Name="Nero_DateAstekhdam" Type="date" Nullable="false" />
+        </EntityType>
+        <EntityType Name="TUser">
+          <Key>
+            <PropertyRef Name="User_ID" />
+          </Key>
+          <Property Name="User_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="User_UserName" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="User_Password" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="User_Cont" Type="int" Nullable="false" />
+        </EntityType>
+        <EntityContainer Name="AnbarDari_DBModelStoreContainer">
+          <EntitySet Name="TAnbar" EntityType="Self.TAnbar" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TNero" EntityType="Self.TNero" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TUser" EntityType="Self.TUser" Schema="dbo" store:Type="Tables" />
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="AnbarDari_DBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="AnbarDari_DBEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="TUsers" EntityType="AnbarDari_DBModel.TUser" />
+          <EntitySet Name="TNeroes" EntityType="AnbarDari_DBModel.TNero" />
+          <EntitySet Name="TAnbars" EntityType="AnbarDari_DBModel.TAnbar" />
+        </EntityContainer>
+        <EntityType Name="TUser">
+          <Key>
+            <PropertyRef Name="User_ID" />
+          </Key>
+          <Property Name="User_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="User_UserName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="User_Password" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="User_Cont" Type="Int32" Nullable="false" />
+        </EntityType>
+        <EntityType Name="TNero">
+          <Key>
+            <PropertyRef Name="Nero_ID" />
+          </Key>
+          <Property Name="Nero_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Nero_FullName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Nero_Mobile" Type="Int64" Nullable="false" />
+          <Property Name="Nero_DateTavalod" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Nero_DateAstekhdam" Type="DateTime" Nullable="false" Precision="0" />
+        </EntityType>
+        <EntityType Name="TAnbar">
+          <Key>
+            <PropertyRef Name="Anbar_ID" />
+          </Key>
+          <Property Name="Anbar_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="Anbar_Title" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="Anbar_Cunt" Type="Int64" Nullable="false" />
+          <Property Name="Anbar_Date" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="Anbar_Time" Type="Time" Nullable="false" Precision="7" />
+          <Property Name="Anbar_Shar" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+        </EntityType>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="AnbarDari_DBModelStoreContainer" CdmEntityContainer="AnbarDari_DBEntities">
+          <EntitySetMapping Name="TUsers">
+            <EntityTypeMapping TypeName="AnbarDari_DBModel.TUser">
+              <MappingFragment StoreEntitySet="TUser">
+                <ScalarProperty Name="User_Cont" ColumnName="User_Cont" />
+                <ScalarProperty Name="User_Password" ColumnName="User_Password" />
+                <ScalarProperty Name="User_UserName" ColumnName="User_UserName" />
+                <ScalarProperty Name="User_ID" ColumnName="User_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TNeroes">
+            <EntityTypeMapping TypeName="AnbarDari_DBModel.TNero">
+              <MappingFragment StoreEntitySet="TNero">
+                <ScalarProperty Name="Nero_DateAstekhdam" ColumnName="Nero_DateAstekhdam" />
+                <ScalarProperty Name="Nero_DateTavalod" ColumnName="Nero_DateTavalod" />
+                <ScalarProperty Name="Nero_Mobile" ColumnName="Nero_Mobile" />
+                <ScalarProperty Name="Nero_FullName" ColumnName="Nero_FullName" />
+                <ScalarProperty Name="Nero_ID" ColumnName="Nero_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TAnbars">
+            <EntityTypeMapping TypeName="AnbarDari_DBModel.TAnbar">
+              <MappingFragment StoreEntitySet="TAnbar">
+                <ScalarProperty Name="Anbar_Shar" ColumnName="Anbar_Shar" />
+                <ScalarProperty Name="Anbar_Time" ColumnName="Anbar_Time" />
+                <ScalarProperty Name="Anbar_Date" ColumnName="Anbar_Date" />
+                <ScalarProperty Name="Anbar_Cunt" ColumnName="Anbar_Cunt" />
+                <ScalarProperty Name="Anbar_Title" ColumnName="Anbar_Title" />
+                <ScalarProperty Name="Anbar_ID" ColumnName="Anbar_ID" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

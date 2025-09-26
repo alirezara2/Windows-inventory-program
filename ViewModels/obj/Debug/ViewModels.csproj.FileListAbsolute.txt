@@ -1,0 +1,6 @@
+D:\Project_CSharp\Accounting\Anbardari\ViewModels\bin\Debug\ViewModels.dll
+D:\Project_CSharp\Accounting\Anbardari\ViewModels\bin\Debug\ViewModels.pdb
+D:\Project_CSharp\Accounting\Anbardari\ViewModels\obj\Debug\ViewModels.csproj.AssemblyReference.cache
+D:\Project_CSharp\Accounting\Anbardari\ViewModels\obj\Debug\ViewModels.csproj.CoreCompileInputs.cache
+D:\Project_CSharp\Accounting\Anbardari\ViewModels\obj\Debug\ViewModels.dll
+D:\Project_CSharp\Accounting\Anbardari\ViewModels\obj\Debug\ViewModels.pdb

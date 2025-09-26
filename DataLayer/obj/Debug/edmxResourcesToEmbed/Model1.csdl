@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="AnbarDari_DBModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityContainer Name="AnbarDari_DBEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="TUsers" EntityType="AnbarDari_DBModel.TUser" />
+    <EntitySet Name="TNeroes" EntityType="AnbarDari_DBModel.TNero" />
+    <EntitySet Name="TAnbars" EntityType="AnbarDari_DBModel.TAnbar" />
+  </EntityContainer>
+  <EntityType Name="TUser">
+    <Key>
+      <PropertyRef Name="User_ID" />
+    </Key>
+    <Property Name="User_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="User_UserName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="User_Password" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="User_Cont" Type="Int32" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TNero">
+    <Key>
+      <PropertyRef Name="Nero_ID" />
+    </Key>
+    <Property Name="Nero_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Nero_FullName" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Nero_Mobile" Type="Int64" Nullable="false" />
+    <Property Name="Nero_DateTavalod" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Nero_DateAstekhdam" Type="DateTime" Nullable="false" Precision="0" />
+  </EntityType>
+  <EntityType Name="TAnbar">
+    <Key>
+      <PropertyRef Name="Anbar_ID" />
+    </Key>
+    <Property Name="Anbar_ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="Anbar_Title" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Anbar_Cunt" Type="Int64" Nullable="false" />
+    <Property Name="Anbar_Date" Type="DateTime" Nullable="false" Precision="0" />
+    <Property Name="Anbar_Time" Type="Time" Nullable="false" Precision="7" />
+    <Property Name="Anbar_Shar" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+</Schema>

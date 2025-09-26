@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="AnbarDari_DBModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="TAnbar">
+    <Key>
+      <PropertyRef Name="Anbar_ID" />
+    </Key>
+    <Property Name="Anbar_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Anbar_Title" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Anbar_Cunt" Type="bigint" Nullable="false" />
+    <Property Name="Anbar_Date" Type="date" Nullable="false" />
+    <Property Name="Anbar_Time" Type="time" Precision="7" Nullable="false" />
+    <Property Name="Anbar_Shar" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="TNero">
+    <Key>
+      <PropertyRef Name="Nero_ID" />
+    </Key>
+    <Property Name="Nero_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Nero_FullName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Nero_Mobile" Type="bigint" Nullable="false" />
+    <Property Name="Nero_DateTavalod" Type="date" Nullable="false" />
+    <Property Name="Nero_DateAstekhdam" Type="date" Nullable="false" />
+  </EntityType>
+  <EntityType Name="TUser">
+    <Key>
+      <PropertyRef Name="User_ID" />
+    </Key>
+    <Property Name="User_ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="User_UserName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="User_Password" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="User_Cont" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="AnbarDari_DBModelStoreContainer">
+    <EntitySet Name="TAnbar" EntityType="Self.TAnbar" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TNero" EntityType="Self.TNero" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="TUser" EntityType="Self.TUser" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

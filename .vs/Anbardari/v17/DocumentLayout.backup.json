@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project_CSharp\\Accounting\\Anbardari\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CD170F0-2EF2-443F-8CDF-D742E43B59E1}|DataLayer\\DataLayer.csproj|d:\\project_csharp\\accounting\\anbardari\\datalayer\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{7CD170F0-2EF2-443F-8CDF-D742E43B59E1}|DataLayer\\DataLayer.csproj|solutionrelative:datalayer\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5FCCAA-75F9-4DD2-A9A3-654AAF0867E5}|app\\app.csproj|d:\\project_csharp\\accounting\\anbardari\\app\\anbar\\frmaddoreditanbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A5FCCAA-75F9-4DD2-A9A3-654AAF0867E5}|app\\app.csproj|solutionrelative:app\\anbar\\frmaddoreditanbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A5FCCAA-75F9-4DD2-A9A3-654AAF0867E5}|app\\app.csproj|d:\\project_csharp\\accounting\\anbardari\\app\\anbar\\frmaddoreditanbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A5FCCAA-75F9-4DD2-A9A3-654AAF0867E5}|app\\app.csproj|solutionrelative:app\\anbar\\frmaddoreditanbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\Project_CSharp\\Accounting\\Anbardari\\DataLayer\\Model1.edmx",
+              "RelativeDocumentMoniker": "DataLayer\\Model1.edmx",
+              "ToolTip": "D:\\Project_CSharp\\Accounting\\Anbardari\\DataLayer\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "DataLayer\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-09-23T14:14:03.938Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAddOrEditAnbar.cs",
+              "DocumentMoniker": "D:\\Project_CSharp\\Accounting\\Anbardari\\app\\anbar\\frmAddOrEditAnbar.cs",
+              "RelativeDocumentMoniker": "app\\anbar\\frmAddOrEditAnbar.cs",
+              "ToolTip": "D:\\Project_CSharp\\Accounting\\Anbardari\\app\\anbar\\frmAddOrEditAnbar.cs",
+              "RelativeToolTip": "app\\anbar\\frmAddOrEditAnbar.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAjwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:39:10.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAddOrEditAnbar.cs [Design]",
+              "DocumentMoniker": "D:\\Project_CSharp\\Accounting\\Anbardari\\app\\anbar\\frmAddOrEditAnbar.cs",
+              "RelativeDocumentMoniker": "app\\anbar\\frmAddOrEditAnbar.cs",
+              "ToolTip": "D:\\Project_CSharp\\Accounting\\Anbardari\\app\\anbar\\frmAddOrEditAnbar.cs [Design]",
+              "RelativeToolTip": "app\\anbar\\frmAddOrEditAnbar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:39:08.93Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
